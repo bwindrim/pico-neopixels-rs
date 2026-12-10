@@ -43,3 +43,12 @@ rp235x-hal = { version = "0.3", features = ["rt", "critical-section-impl"] }
 
 [target."thumbv8m.main-none-eabihf".dependencies]
 rp235x-hal = { version = "0.3", features = ["rt", "critical-section-impl"] }
+
+[profile.dev]
+opt-level = 1
+debug = 2
+
+[profile.release]
+opt-level = 3
+debug = 2
+lto = true
